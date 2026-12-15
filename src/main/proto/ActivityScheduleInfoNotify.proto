@@ -1,0 +1,11 @@
+
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "ActivityScheduleInfo.proto";
+
+// 4.8.0 (GOIBOFCAPBN, CmdId: 28447)
+message ActivityScheduleInfoNotify {
+  uint32 remain_fly_sea_lamp_num = 8;
+  repeated ActivityScheduleInfo activity_schedule_list = 10;
+}
+

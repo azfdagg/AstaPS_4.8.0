@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChatInfo.proto";
+
+// 4.8.0 (APBNMLOENLG, CmdId: 6371)
+message PrivateChatNotify {
+  ChatInfo chat_info = 13;
+}

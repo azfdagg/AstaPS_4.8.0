@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeMarkPointSceneData.proto";
+
+// 4.8.0 (NOCHECDHLII, CmdId: 23033)
+message HomeMarkPointNotify {
+  repeated HomeMarkPointSceneData mark_point_data_list = 2;
+}
+

@@ -1,0 +1,7 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.8.0 (PGFHGKHICPC, CmdId: 20634)
+message ChooseCurAvatarTeamReq {
+  uint32 team_id = 12;
+}

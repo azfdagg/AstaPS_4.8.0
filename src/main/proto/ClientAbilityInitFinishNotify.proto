@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityInvokeEntry.proto";
+
+// 4.8.0 (OBPPJPEOAOK, CmdId: 21548)
+message ClientAbilityInitFinishNotify {
+  repeated AbilityInvokeEntry invokes = 1;
+  uint32 entity_id = 3;
+}

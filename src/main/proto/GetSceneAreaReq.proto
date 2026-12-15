@@ -1,0 +1,8 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.8.0 (MOJKNBDAIGL, CmdId: 26405)
+message GetSceneAreaReq {
+  uint32 belong_uid = 8;
+  uint32 scene_id = 13;
+}

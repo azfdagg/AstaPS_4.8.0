@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MailData.proto";
+
+// 4.8.0 (AJOOOCKCDKP, CmdId: 21064)
+message GetAllMailResultNotify {
+  bool is_collected = 2;
+  repeated MailData mail_list = 3;
+  string transaction = 4;
+  int32 retcode = 5;
+  uint32 packet_num = 7;
+  uint32 packet_be_sent_num = 12;
+}
+

@@ -1,0 +1,8 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+// CmdId: 28859
+// Obf: FPPEJACMKOJ
+message UnlockedFurnitureFormulaDataNotify {
+	bool is_all = 4;
+	repeated uint32 furniture_id_list = 15;
+}

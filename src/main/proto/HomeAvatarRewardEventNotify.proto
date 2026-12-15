@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "HomeAvatarRewardEventInfo.proto";
+
+// 4.8.0 (JCGCDFFODIF, CmdId: 9935)
+message HomeAvatarRewardEventNotify {
+  repeated HomeAvatarRewardEventInfo pending_list = 1;
+  HomeAvatarRewardEventInfo reward_event = 14;
+  bool is_event_trigger = 15;
+}
+

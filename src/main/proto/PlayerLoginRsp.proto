@@ -1,0 +1,30 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "ResVersionConfig.proto";
+import "ShortAbilityHashPair.proto";
+import "FeatureBlockInfo.proto";
+import "StopServerInfo.proto";
+import "BlockInfo.proto";
+
+// 4.8.0 (OHMIGHGDCFA, CmdId: 27522)
+message PlayerLoginRsp {
+  int32 retcode = 2;
+  bool is_new_player = 5;
+  uint64 login_rand = 6;
+  uint32 target_uid = 7;
+  string game_biz = 9;
+  uint32 player_data_version = 13;
+  map<string, int32> ability_hash_map = 14;
+  StopServerInfo stop_server_info = 297;
+  ResVersionConfig res_version_config = 365;
+  string country_code = 477;
+  double total_tick_time = 797;
+  repeated ShortAbilityHashPair short_ability_hash_map = 1615;
+  ResVersionConfig next_res_version_config = 1641;
+  repeated FeatureBlockInfo feature_block_info_list = 1786;
+  map<uint32, BlockInfo> block_info_map = 1849;
+}
+
+
+

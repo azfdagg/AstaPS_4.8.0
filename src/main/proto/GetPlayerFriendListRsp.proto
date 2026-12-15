@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "FriendBrief.proto";
+
+// 4.8.0 (FBGIFADHFLK, CmdId: 3022)
+message GetPlayerFriendListRsp {
+  repeated FriendBrief ask_friend_list = 2;
+  int32 retcode = 10;
+  repeated FriendBrief friend_list = 11;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "MailData.proto";
+
+// 4.8.0 (JGJOMJDIELJ, CmdId: 200)
+message GetAllMailRsp {
+  bool is_collected = 2;
+  int32 retcode = 6;
+  bool is_truncated = 8;
+  repeated MailData mail_list = 10;
+}
+

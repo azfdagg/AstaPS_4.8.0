@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeResource.proto";
+
+// 4.8.0 (HIDBBEBKGCI, CmdId: 24989)
+message HomeResourceNotify {
+  HomeResource home_coin = 12;
+  HomeResource fetter_exp = 13;
+}
+

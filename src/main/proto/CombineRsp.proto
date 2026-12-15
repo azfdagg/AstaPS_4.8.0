@@ -1,0 +1,18 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "ItemParam.proto";
+
+// 4.8.0 (BDFPKCMFGOB, CmdId: 530)
+message CombineRsp {
+  repeated ItemParam cost_item_list = 2;
+  repeated ItemParam result_item_list = 3;
+  uint32 combine_id = 4;
+  repeated ItemParam totalExtraItemList = 5;
+  int32 retcode = 7;
+  repeated ItemParam totalRandomItemList = 8;
+  repeated ItemParam total_return_item_list = 10;
+  uint64 avatar_guid = 11;
+  uint32 combine_count = 12;
+  repeated ItemParam uk10 = 14;
+}
+

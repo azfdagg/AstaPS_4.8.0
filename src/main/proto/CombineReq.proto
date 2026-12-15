@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.8.0 (PCIPPBMFICP, CmdId: 1939)
+message CombineReq {
+  uint32 combine_id = 4;
+  uint64 avatar_guid = 9;
+  uint32 combine_count = 13;
+}
+
+

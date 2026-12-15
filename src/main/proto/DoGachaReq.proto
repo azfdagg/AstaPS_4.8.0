@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.8.0 (ILFNBMNMDGG, CmdId: 29671)
+message DoGachaReq {
+  uint32 gacha_random = 4;
+  string gacha_tag = 10;
+  uint32 gacha_schedule_id = 11;
+  uint32 gacha_times = 12;
+  uint32 gacha_type = 15;
+}
+

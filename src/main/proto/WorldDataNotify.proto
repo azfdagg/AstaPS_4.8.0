@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "PropValue.proto";
+
+// 4.8.0 (IGPCOLOPDLF, CmdId: 4936)
+message WorldDataNotify {
+  map<uint32, PropValue> world_prop_map = 15;
+}

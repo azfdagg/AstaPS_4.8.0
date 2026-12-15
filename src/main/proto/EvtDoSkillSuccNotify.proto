@@ -1,0 +1,13 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+import "ForwardType.proto";
+
+// 4.8.0 (FIIMEBKNADC, CmdId: 24015)
+message EvtDoSkillSuccNotify {
+  Vector forward = 1;
+  ForwardType forward_type = 9;
+  uint32 caster_id = 11;
+  uint32 skill_id = 14;
+}

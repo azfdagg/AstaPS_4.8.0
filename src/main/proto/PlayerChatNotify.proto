@@ -1,0 +1,10 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChatInfo.proto";
+
+// 4.8.0 (KCKHJNPNMDK, CmdId: 26848)
+message PlayerChatNotify {
+  uint32 channel_id = 6;
+  ChatInfo chat_info = 11;
+}

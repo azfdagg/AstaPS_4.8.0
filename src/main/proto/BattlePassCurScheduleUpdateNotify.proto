@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BattlePassSchedule.proto";
+
+// 4.8.0 (EPOMDCOFEKD, CmdId: 2406)
+message BattlePassCurScheduleUpdateNotify {
+  bool have_cur_schedule = 4;
+  BattlePassSchedule cur_schedule = 7;
+}
+

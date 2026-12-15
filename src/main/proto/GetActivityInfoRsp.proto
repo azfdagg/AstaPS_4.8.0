@@ -1,0 +1,13 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "ActivityInfo.proto";
+import "Uint32Pair.proto";
+
+// 4.8.0 (PDNIDNPLGAO, CmdId: 3006)
+message GetActivityInfoRsp {
+  repeated ActivityInfo activity_info_list = 1;
+  repeated Uint32Pair disable_transfer_point_interaction_list = 7;
+  int32 retcode = 9;
+  repeated uint32 activated_sale_id_list = 12;
+}
+

@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// 4.8.0 (NDLNPODGLKB, CmdId: 2812)
+message ChangeAvatarRsp {
+  int32 retcode = 4;
+  uint64 cur_guid = 8;
+  uint32 skill_id = 9;
+}
