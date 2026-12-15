@@ -1,5 +1,12 @@
 # AstaPS
 
+Resources - https://github.com/azfdagg/Asta-4.8_res
+Patch - https://github.com/azfdagg/4.8_patch_2
+
+
+
+
+
 English · [简体中文](README_zh-CN.md) · [繁體中文](README_zh-TW.md)
 
 A private server for Genshin Impact **7.2.0**, built on Grasscutter.
